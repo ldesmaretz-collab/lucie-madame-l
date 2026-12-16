@@ -136,92 +136,95 @@
 }</script>
   </head>
   <body>
-    <div class="site-intro" aria-hidden="true">
-      <div class="intro-panel intro-panel-left">
-        <img src="../assets/site/hero-sequence-01.jpg" alt="" width="1600" height="1085" decoding="async" fetchpriority="high">
-      </div>
-      <div class="intro-panel intro-panel-center">
-        <img src="../assets/site/hero-sequence-02.jpg" alt="" width="1400" height="936" decoding="async">
-      </div>
-      <div class="intro-panel intro-panel-right">
-        <img src="../assets/site/hero-sequence-03.jpg" alt="" width="1400" height="936" decoding="async">
-      </div>
-      <div class="intro-lines">
-        <span></span>
-        <span></span>
-      </div>
-      <div class="intro-brand">
-        <img class="intro-logo" src="../assets/site/logo-wordmark-olive-gloss.png" alt="" width="633" height="182" decoding="async">
-        <span class="intro-tagline">Image strategy - Influence - Brand experiences</span>
-      </div>
-      <div class="intro-wipe"></div>
-    </div>
-    
-    <header class="site-header is-scrolled" data-header>
-      <a class="brand-mark" href="/en/#accueil" aria-label="Back to Studio Madame-L home">
-        <img src="../assets/site/logo-wordmark-olive-gloss.png" alt="Studio Madame-L" width="633" height="182">
+    <header class="v2-header" data-header>
+      <a class="v2-logo" href="/en/" aria-label="Back to Studio Madame-L home">
+        <img src="../assets/site/logo-wordmark-transparent.png" alt="Studio Madame-L" width="633" height="182">
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" data-menu-toggle>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="site-nav" id="navigation" data-nav>
+      <nav class="v2-nav" id="v2-nav" aria-label="Main navigation" data-nav>
+        <a href="/en/">Home</a>
         <a href="/en/#approche">Approach</a>
-        <a href="/en/#piliers">Offer</a>
-        <a href="/en/#projets">Projects</a>
-        <a href="/en/lucie">Lucie</a>
-        <a class="nav-cta" href="/en/#contact">Discuss a project</a>
-        <a class="lang-link" data-lang-label="Français" href="../lucie" aria-label="Voir le site en français"><span>FR</span></a>
+        <a href="/en/#services">Offer</a>
+        <a href="/en/#work">Projects</a>
+        <a href="#top" aria-current="page">Lucie</a>
+        <a class="v2-lang-link" href="/lucie" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+        <a class="v2-contact-pill" href="#contact">Discuss a project</a>
       </nav>
     </header>
-    <main>
-      
-      <section class="profile-hero">
-        <div class="profile-copy" data-reveal>
-          <p class="eyebrow">Lucie Ramon</p>
-          <h1>An eye for image, network and field execution.</h1>
-          <p>Based in Aix-en-Provence, Lucie supports brands, venues and talents in building a clear image, the right kind of reach and aligned opportunities.</p>
+
+    <main id="top" class="v2-ref-main">
+      <section class="v2-ref-hero">
+        <div class="v2-ref-copy">
+          <a class="v2-ref-back" href="/en/">Back to home</a>
+          <p class="v2-ref-kicker">Lucie Ramon · founder of Studio Madame-L</p>
+          <h1>Brand strategy shaped by hands-on experience.</h1>
+          <p class="v2-ref-summary">Based in Aix-en-Provence, Lucie helps brands, venues and artists define their identity, reach the right audiences and find partners who share their goals.</p>
         </div>
-        <figure class="profile-photo profile-photo-real" data-reveal>
-          <img src="../assets/site/lucie-ramon-photo.jpg" alt="Portrait of Lucie Ramon" width="800" height="800" loading="lazy" decoding="async">
-          <figcaption>Lucie Ramon - founder of Studio Madame-L</figcaption>
+        <figure class="v2-ref-media">
+          <img src="../assets/site/lucie-ramon-photo.jpg" alt="Portrait of Lucie Ramon" width="800" height="800" fetchpriority="high" decoding="async">
         </figure>
       </section>
-      <section class="profile-intro section" data-reveal>
-        <div class="section-kicker">Background</div>
-        <div class="profile-statement">
-          <h2>From field production to image strategy.</h2>
-          <p>Her path was shaped alongside brands and venues with strong image value, through concrete experience in 360° event management, field production and brand activation. This execution culture allows her to approach strategy through one question: how can an idea become visible, coherent and useful for business?</p>
-          <p>What guides her approach: creating projects that are beautiful, right and useful, able to produce image, connection and business value.</p>
+
+      <section class="v2-services">
+        <div class="v2-section-title">
+          <p>Background</p>
+          <h2>From producing events to shaping brands.</h2>
+        </div>
+        <div class="v2-section-copy">
+          <p>Lucie built her career managing events and producing brand activations for brands and venues. That experience shapes the question she asks at the start of each project. How will people encounter the idea, and what will it do for the business?</p>
+          <p>She looks for a format that reflects the brand, brings people together and supports the client’s commercial goals.</p>
+        </div>
+        <div class="v2-service-list">
+          <article>
+            <span>01</span>
+            <h3>360° event management</h3>
+            <p>Lucie oversees production, coordinates partners and manages the schedule, from the first guest invitation to the final details on site.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Brand activation</h3>
+            <p>Her work spans projects for Balmain Paris × Chivas, Aigle, Adidas × Foot Locker, Polaroid, Lolë and Decathlon × Club Mickey.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Influencers &amp; talent</h3>
+            <p>Lucie identifies artists, creators and ambassadors whose work fits the brand, negotiates terms and coordinates campaigns.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Partnerships &amp; experiences</h3>
+            <p>Studio Madame-L introduces brands to potential partners and helps them develop joint events, campaigns and content.</p>
+          </article>
         </div>
       </section>
-      <section class="timeline-section section">
-        <div class="timeline">
-          <article data-reveal><span>01</span><h2>360° event management</h2><p>Coordination, production, partners, timing, guests, content and on-site experience: Lucie keeps a global view without losing field precision.</p></article><article data-reveal><span>02</span><h2>Brand activation</h2><p>Balmain Paris x Chivas, Aigle, Adidas x Foot Locker, Polaroid, Lolë and Decathlon x Club Mickey show her ability to turn a concept into a concrete, memorable and embodied experience.</p></article><article data-reveal><span>03</span><h2>Influence &amp; talents</h2><p>Casting, negotiation, influence campaigns, personality partnerships and brand / talent deals: the point is to create associations that make sense, carry image and hold business potential.</p></article><article data-reveal><span>04</span><h2>Partnerships &amp; experiences</h2><p>Introductions, image partnerships and venue experiences: Studio Madame-L creates contexts where image takes shape in a place, an encounter, a campaign, content or an experience.</p></article>
+
+      <section class="v2-work">
+        <div class="v2-section-title">
+          <p>What she brings</p>
+          <h2>Creative direction grounded in production.</h2>
+        </div>
+        <ul class="v2-ref-role">
+          <li>The ability to define clear positioning without making the project feel too corporate.</li>
+          <li>A network of brands, venues, artists, creators and production partners.</li>
+          <li>Practical experience of turning a creative concept into an event that works on site.</li>
+          <li>An eye for the details that connect a brand’s message, content and guest experience.</li>
+        </ul>
+        <div class="v2-work-more">
+          <a href="/en/#work">View projects</a>
+          <a href="marketing-consultant-aix-en-provence">Marketing consultant in Aix-en-Provence</a>
         </div>
       </section>
-      <section class="lucie-values section" data-reveal>
+
+      <section class="v2-contact" id="contact">
         <div>
-          <p class="section-kicker">What she brings</p>
-          <h2>A view that is strategic, sensitive and operational.</h2>
+          <p>Contact</p>
+          <h2>Want to introduce a brand, a venue or an artist to a wider audience?</h2>
+          <div class="contact-links">
+            <a href="mailto:lucie@madame-l.studio">lucie@madame-l.studio</a>
+            <a href="tel:+33611781764">+33 6 11 78 17 64</a>
+            <a href="https://www.linkedin.com/in/lucie-ramon-b3713a33" target="_blank" rel="noopener">Open LinkedIn</a>
+          </div>
         </div>
-        <div class="value-grid">
-          <p>The ability to define clear positioning without making the project feel too corporate.</p><p>A network of brands, venues, talents, creators and partners that can be activated.</p><p>A field culture that turns ideas into feasible, elegant and activatable formats.</p><p>An image sense that keeps discourse, experience and content aligned.</p>
-        </div>
-      </section>
-      
-    <section class="contact section" id="contact" data-reveal>
-      <div>
-        <div class="section-kicker">Contact</div>
-        <h2>Do you have a launch, venue, brand or talent to make more visible? Let us talk.</h2>
-        <div class="contact-links">
-          <a href="mailto:lucie@madame-l.studio">lucie@madame-l.studio</a>
-          <a href="tel:+33611781764">06 11 78 17 64</a>
-          <a href="https://www.linkedin.com/in/lucie-ramon-b3713a33" target="_blank" rel="noopener">Open LinkedIn</a>
-        </div>
-      </div>
-      <form class="contact-form" data-contact-form>
-        <div class="form-grid">
+        <form data-v2-form method="post" action="mailto:lucie@madame-l.studio" enctype="text/plain">
           <label>
             <span>First name</span>
             <input name="firstName" type="text" autocomplete="given-name" required>
@@ -234,77 +237,75 @@
             <span>Email</span>
             <input name="email" type="email" autocomplete="email" required>
           </label>
-        </div>
-        <label>
-          <span>Request subject</span>
-          <select name="subject">
-            <option>Launch / visibility</option>
-            <option>Brand strategy</option>
-            <option>Influence campaign</option>
-            <option>Venue experience / event</option>
-            <option>Image partnership</option>
-            <option>Talent opportunity</option>
-          </select>
-        </label>
-        <label>
-          <span>Message</span>
-          <textarea name="message" rows="4" required></textarea>
-        </label>
-        <button class="button button-dark" type="submit">Discuss a project</button>
-        <p class="form-note">The information sent through this form is used only to answer your request.</p>
-        <p class="form-status" data-form-status aria-live="polite"></p>
-      </form>
-    </section>
+          <label>
+            <span>Request subject</span>
+            <select name="subject">
+              <option>Launch / visibility</option>
+              <option>Brand strategy</option>
+              <option>Influence campaign</option>
+              <option>Venue experience / event</option>
+              <option>Image partnership</option>
+              <option>Talent opportunity</option>
+            </select>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Prepare my email</button>
+          <p class="form-note">The information sent through this form is used only to answer your request.</p>
+          <p data-v2-status role="status" aria-live="polite"></p>
+        </form>
+      </section>
     </main>
-    <button class="scroll-top" type="button" data-scroll-top aria-label="Back to top" title="Back to top">
-      <span aria-hidden="true"></span>
-    </button>
-    
-    <footer class="site-footer">
-      <div class="footer-main">
-        <div class="footer-brand">
-          <a href="/en/#accueil" aria-label="Studio Madame-L">
-            <img src="../assets/site/logo-wordmark-olive-gloss.png" alt="Studio Madame-L" width="633" height="182" loading="lazy" decoding="async">
-          </a>
-          <p>Independent studio for image strategy, influence and image partnerships.</p>
+
+    <footer class="v2-footer">
+      <div class="v2-footer-main">
+        <div class="v2-footer-brand">
+          <strong>Studio Madame-L</strong>
+          <p>Independent studio for partnerships, collaborations and brand experiences.</p>
         </div>
-        <nav class="footer-nav" aria-label="Footer navigation">
+        <nav class="v2-footer-nav" aria-label="Footer navigation">
           <div>
             <p>Site</p>
+            <a href="/en/#top">Home</a>
             <a href="/en/#approche">Approach</a>
-            <a href="/en/#piliers">Offer</a>
-            <a href="/en/#projets">Projects</a>
-            <a href="/en/lucie">Lucie</a>
-            <a href="/en/marketing-consultant-aix-en-provence">Marketing consultant in Aix</a>
-            <a href="/en/#contact">Contact</a>
+            <a href="/en/#services">Offer</a>
+            <a href="/en/#work">Projects</a>
+            <a href="#top" aria-current="page">Lucie</a>
+            <a href="#contact">Contact</a>
           </div>
           <div>
             <p>Expertise</p>
-            <a href="/en/#piliers">Brand strategy</a>
-            <a href="/en/brand-events-influencers-ambassadors-artists">Influence & talents</a>
-            <a href="/en/#piliers">Image partnerships</a>
-            <a href="/en/#projets">Field production</a>
+            <a href="/en/brand-partnerships-sponsorship">Partnerships &amp; sponsorship</a>
+            <a href="/en/brand-events-influencers-ambassadors-artists">Collaborations &amp; talent</a>
+            <a href="/en/partnership-strategy-negotiation">Partnership strategy</a>
+            <a href="/en/premium-brand-experiences-france">Premium brand experiences</a>
+            <a href="marketing-consultant-aix-en-provence">Marketing consultant in Aix</a>
           </div>
           <div>
             <p>Contact</p>
             <a href="mailto:lucie@madame-l.studio">lucie@madame-l.studio</a>
-            <a href="tel:+33611781764">06 11 78 17 64</a>
+            <a href="tel:+33611781764">+33 6 11 78 17 64</a>
             <a href="https://www.linkedin.com/in/lucie-ramon-b3713a33" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="/">Version française</a>
           </div>
           <div>
-            <p>Legal</p>
-            <a href="/en/legal-notice">Legal notice</a>
-            <a href="/en/privacy-policy">Privacy policy</a>
+            <p>Information</p>
+            <a href="legal-notice">Legal notice</a>
+            <a href="privacy-policy">Privacy policy</a>
             <a href="../sitemap.xml">Sitemap</a>
+            <a href="/lucie" hreflang="fr" lang="fr">Version française</a>
           </div>
         </nav>
       </div>
-      <div class="footer-bottom">
-        <p>© 2026 Studio Madame-L. All rights reserved.</p>
+      <div class="v2-footer-bottom">
+        <p>&copy; 2026 Studio Madame-L. All rights reserved.</p>
         <p>Independent studio based in Aix-en-Provence.</p>
       </div>
     </footer>
+
+    <button class="v2-scroll-top" type="button" aria-label="Back to top" data-scroll-top></button>
+
     <script src="../script.js"></script>
   </body>
 </html>

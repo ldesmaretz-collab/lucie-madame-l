@@ -96,19 +96,15 @@
     <script src="../script.js" defer></script>
   </head>
   <body class="v2-reference-body">
-    
-    <header class="v2-header is-scrolled" data-header>
+
+    <header class="v2-header" data-header>
       <a class="v2-logo" href="/" aria-label="Retour à l'accueil Studio Madame-L">
-        <img src="../assets/site/logo-wordmark-transparent.png" alt="Studio Madame-L">
+        <img src="../assets/site/logo-wordmark-transparent.png" alt="Studio Madame-L" width="633" height="182">
       </a>
-      <button class="v2-menu-button" type="button" aria-expanded="false" aria-controls="v2-nav" data-menu-toggle>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="v2-nav" id="v2-nav" data-nav>
+      <nav class="v2-nav" id="v2-nav" aria-label="Navigation principale" data-nav>
         <a href="/#top">Accueil</a><a href="/#approche">Approche</a><a href="/#services">Offre</a><a href="/#work">Références</a><a href="/#story">Lucie</a>
-        <a class="v2-contact-pill" href="/#contact">Contact</a>
-        <a href="/en/projects/polaroid-eyewear-summer-activation" aria-label="View this page in English">EN</a>
+        <a class="v2-lang-link" href="/en/projects/polaroid-eyewear-summer-activation" hreflang="en" lang="en" aria-label="English version">EN</a>
+        <a class="v2-contact-pill" href="/#contact">Parler d’un projet</a>
       </nav>
     </header>
     <main class="v2-ref-main">
@@ -116,7 +112,7 @@
         <div class="v2-ref-copy">
           <a class="v2-ref-back" href="/#work">Retour aux références</a>
           <p class="v2-ref-kicker">Polaroid Eyewear &middot; 2022</p>
-          <h1>Polaroid Eyewear - Activation été</h1>
+          <h1>Polaroid Eyewear <span>Activation été</span></h1>
           <p class="v2-ref-summary">Activation terrain, opticiens, clubs de plage, digital local</p>
           <p class="v2-ref-disclaimer">Projet réalisé dans le cadre du parcours professionnel antérieur de Lucie Ramon.</p>
           <div class="v2-ref-logo-row" aria-label="Logos des marques"><img src="../assets/site/brand-logos/polaroid.svg" alt="Polaroid"></div>
@@ -130,13 +126,6 @@
         <p><span>Client</span>Polaroid Eyewear</p>
         <p><span>Année</span>2022</p>
         <p><span>Périmètre</span>Activation terrain, opticiens, clubs de plage, digital local</p>
-      </section>
-
-      <section class="v2-ref-marquee" aria-label="Territoires du projet">
-        <div>
-          <span>Polaroid Eyewear</span><span>Activation terrain, opticiens, clubs de plage, digital local</span><span>Pilotage d'expériences</span><span>Preuve image</span>
-          <span>Polaroid Eyewear</span><span>Activation terrain, opticiens, clubs de plage, digital local</span><span>Pilotage d'expériences</span><span>Preuve image</span>
-        </div>
       </section>
 
       <section class="v2-ref-section">
@@ -159,10 +148,10 @@
               <p class="v2-ref-kicker">Matière visuelle</p>
               <div class="v2-ref-gallery">
               <figure>
-                <img src="../assets/site/final-project-polaroid-dotation.jpg" alt="Dotations Polaroid Eyewear">
+                <a href="../assets/site/final-project-polaroid-dotation.jpg" data-photo aria-label="Agrandir la photo — Dotations Polaroid Eyewear"><img src="../assets/site/final-project-polaroid-dotation.jpg" alt="Dotations Polaroid Eyewear"></a>
               </figure>
               <figure>
-                <img src="../assets/site/project-polaroid-beach-chair.jpg" alt="Activation Polaroid en club de plage">
+                <a href="../assets/site/project-polaroid-beach-chair.jpg" data-photo aria-label="Agrandir la photo — Activation Polaroid en club de plage"><img src="../assets/site/project-polaroid-beach-chair.jpg" alt="Activation Polaroid en club de plage"></a>
               </figure>
               </div>
             </article>
@@ -188,6 +177,13 @@
         <a href="lole-sunset-yoga-experience" aria-label="Ouvrir Lolë - Sunset Yoga Experience"></a>
       </section>
     </main>
+    <dialog class="v2-viewer" aria-labelledby="photo-title">
+      <button type="button" aria-label="Fermer la photo">×</button>
+      <figure>
+        <figcaption id="photo-title"></figcaption>
+      </figure>
+    </dialog>
+
     <footer class="v2-footer">
       <div class="v2-footer-main">
         <div class="v2-footer-brand">
@@ -205,10 +201,10 @@
           </div>
           <div>
             <p>Expertises</p>
-            <a href="/#services">Strat&eacute;gie & image</a>
-            <a href="/evenements-influence-ambassadeurs-artistes">Influence & talents</a>
-            <a href="/agence-evenementielle-luxe-france">&Eacute;v&eacute;nementiel luxe</a>
-            <a href="/#work">Pilotage d'expériences</a>
+            <a href="/partenariats-marque-sponsoring">Partenariats &amp; sponsoring</a>
+            <a href="/evenements-influence-ambassadeurs-artistes">Collaborations &amp; talents</a>
+            <a href="/strategie-negociation-partenariats">Stratégie &amp; négociation</a>
+            <a href="/agence-evenementielle-luxe-france">Activations premium</a>
           </div>
           <div>
             <p>Contact</p>

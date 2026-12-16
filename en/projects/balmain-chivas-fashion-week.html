@@ -96,19 +96,15 @@
     <script src="../../script.js" defer></script>
   </head>
   <body class="v2-reference-body">
-    
-    <header class="v2-header is-scrolled" data-header>
+
+    <header class="v2-header" data-header>
       <a class="v2-logo" href="/en/" aria-label="Back to Studio Madame-L home">
-        <img src="../../assets/site/logo-wordmark-transparent.png" alt="Studio Madame-L">
+        <img src="../../assets/site/logo-wordmark-transparent.png" alt="Studio Madame-L" width="633" height="182">
       </a>
-      <button class="v2-menu-button" type="button" aria-expanded="false" aria-controls="v2-nav" data-menu-toggle>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="v2-nav" id="v2-nav" data-nav>
+      <nav class="v2-nav" id="v2-nav" aria-label="Main navigation" data-nav>
         <a href="/en/#top">Home</a><a href="/en/#approche">Approach</a><a href="/en/#services">Offer</a><a href="/en/#work">Projects</a><a href="/en/#story">Lucie</a>
-        <a class="v2-contact-pill" href="/en/#contact">Contact</a>
-        <a href="../../projects/balmain-chivas-fashion-week" aria-label="View the page in French">FR</a>
+        <a class="v2-lang-link" href="../../projects/balmain-chivas-fashion-week" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+        <a class="v2-contact-pill" href="/en/#contact">Discuss a project</a>
       </nav>
     </header>
     <main class="v2-ref-main">
@@ -116,7 +112,7 @@
         <div class="v2-ref-copy">
           <a class="v2-ref-back" href="/en/#work">Back to projects</a>
           <p class="v2-ref-kicker">Balmain Paris x Chivas &middot; 2022</p>
-          <h1>Balmain Paris x Chivas - Paris Fashion Week</h1>
+          <h1>Balmain Paris x Chivas <span>Paris Fashion Week</span></h1>
           <p class="v2-ref-summary">VIP experience, luxury mixology, brand activation</p>
           <p class="v2-ref-disclaimer">Project completed as part of Lucie Ramon's previous professional background.</p>
           <div class="v2-ref-logo-row" aria-label="Brand logos"><img src="../../assets/site/brand-logos/balmain.svg" alt="Balmain"><img src="../../assets/site/brand-logos/chivas.svg" alt="Chivas Regal"></div>
@@ -130,13 +126,6 @@
         <p><span>Client</span>Balmain Paris x Chivas</p>
         <p><span>Year</span>2022</p>
         <p><span>Scope</span>VIP experience, luxury mixology, brand activation</p>
-      </section>
-
-      <section class="v2-ref-marquee" aria-label="Project territories">
-        <div>
-          <span>Balmain Paris x Chivas</span><span>VIP experience, luxury mixology, brand activation</span><span>Experience leadership</span><span>Image proof</span>
-          <span>Balmain Paris x Chivas</span><span>VIP experience, luxury mixology, brand activation</span><span>Experience leadership</span><span>Image proof</span>
-        </div>
       </section>
 
       <section class="v2-ref-section">
@@ -159,10 +148,10 @@
               <p class="v2-ref-kicker">Visual material</p>
               <div class="v2-ref-gallery">
               <figure>
-                <img src="../../assets/site/final-project-balmain-cocktail.jpg" alt="Chivas bar detail during Fashion Week">
+                <a href="../../assets/site/final-project-balmain-cocktail.jpg" data-photo aria-label="View larger photo — Portrait against the Balmain Paris backdrop"><img src="../../assets/site/final-project-balmain-cocktail.jpg" alt="Portrait against the Balmain Paris backdrop"></a>
               </figure>
               <figure>
-                <img src="../../assets/site/final-project-balmain-talent.jpg" alt="Balmain x Chivas reception area">
+                <a href="../../assets/site/final-project-balmain-talent.jpg" data-photo aria-label="View larger photo — Chivas bar during Fashion Week"><img src="../../assets/site/final-project-balmain-talent.jpg" alt="Chivas bar during Fashion Week"></a>
               </figure>
               </div>
             </article>
@@ -188,6 +177,13 @@
         <a href="aigle-le-nid-wild-love" aria-label="Open Aigle - Le Nid Wild Love"></a>
       </section>
     </main>
+    <dialog class="v2-viewer" aria-labelledby="photo-title">
+      <button type="button" aria-label="Close photo">×</button>
+      <figure>
+        <figcaption id="photo-title"></figcaption>
+      </figure>
+    </dialog>
+
     <footer class="v2-footer">
       <div class="v2-footer-main">
         <div class="v2-footer-brand">
@@ -205,15 +201,15 @@
           </div>
           <div>
             <p>Expertise</p>
-            <a href="/en/#services">Image strategy</a>
-            <a href="/en/brand-events-influencers-ambassadors-artists">Influence & talents</a>
-            <a href="/en/#services">Partnerships & experiences</a>
-            <a href="/en/#work">Experience leadership</a>
+            <a href="/en/brand-partnerships-sponsorship">Partnerships &amp; sponsorship</a>
+            <a href="/en/brand-events-influencers-ambassadors-artists">Collaborations &amp; talent</a>
+            <a href="/en/partnership-strategy-negotiation">Strategy &amp; negotiation</a>
+            <a href="/en/premium-brand-experiences-france">Premium brand experiences</a>
           </div>
           <div>
             <p>Contact</p>
             <a href="mailto:lucie@madame-l.studio">lucie@madame-l.studio</a>
-            <a href="tel:+33611781764">06 11 78 17 64</a>
+            <a href="tel:+33611781764">+33 6 11 78 17 64</a>
             <a href="https://www.linkedin.com/in/lucie-ramon-b3713a33" target="_blank" rel="noopener">LinkedIn</a>
           </div>
           <div>
@@ -221,7 +217,7 @@
             <a href="../legal-notice">Legal notice</a>
             <a href="../privacy-policy">Privacy policy</a>
             <a href="../../sitemap.xml">Sitemap</a>
-            <a href="/">Version fran&ccedil;aise</a>
+            <a href="/projects/balmain-chivas-fashion-week">Version fran&ccedil;aise</a>
           </div>
         </nav>
       </div>
