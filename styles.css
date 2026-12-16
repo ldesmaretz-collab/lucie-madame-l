@@ -2,7 +2,7 @@
 :root {
   --ink: #211f1b;
   --paper: #faf8f3;
-  --cream: #e8e0d3;
+  --cream: #ded4c4;
   --gold: #836531;
   --light-gold: #e8cd9d;
   --muted: #605d57;
@@ -297,7 +297,9 @@ main:not(.v2-home) .v2-hero-shade {
 .v2-services, .v2-work + .v2-story, .v2-work + .v2-contact, .v2-carousel,
 .v2-ref-meta, .v2-ref-role li, .v2-ref-results p {
   background: var(--cream);
-  --gold: #7d5f2d;
+  --gold: #745727;
+  --muted: #5b5852;
+  --line: #bdb4a4;
 }
 .v2-stats, .v2-service-list, .v2-work-grid, .v2-faq-list { margin-top: clamp(24px, 2.2vw, 32px); }
 .v2-stats {
@@ -320,7 +322,7 @@ main:not(.v2-home) .v2-hero-shade {
 .v2-service-list article {
   position: relative;
   padding: 32px 0 34px clamp(44px, 4vw, 70px);
-  border-top: 1px solid #c6bfb2;
+  border-top: 1px solid var(--line);
 }
 .v2-service-list span {
   position: absolute;
@@ -340,7 +342,7 @@ main:not(.v2-home) .v2-hero-shade {
 .v2-service-list + .v2-section-copy {
   max-width: none;
   padding-top: 26px;
-  border-top: 1px solid #c6bfb2;
+  border-top: 1px solid var(--line);
   margin-top: 0;
   font-size: 1rem;
 }
@@ -546,7 +548,7 @@ body:has(.v2-viewer[open]) { overflow: hidden; }
   padding: 34px var(--gutter);
 }
 .v2-ref-meta p { font-size: clamp(1rem, 1.22vw, 1.25rem); }
-.v2-ref-meta p + p { padding-left: 3vw; border-left: 1px solid #ccc3b3; }
+.v2-ref-meta p + p { padding-left: 3vw; border-left: 1px solid var(--line); }
 .v2-ref-meta p:not(:last-child) { padding-right: 22px; }
 .v2-ref-meta span { display: block; margin-bottom: 8px; }
 .v2-ref-grid { display: grid; grid-template-columns: 20% minmax(0, 1fr); gap: 5vw; align-items: start; }
@@ -816,7 +818,7 @@ body:has(.v2-viewer[open]) { overflow: hidden; }
   .legal-list h2 { font-size: 1.5rem; }
   .v2-ref-hero { padding-block: calc(var(--header) + 32px) 40px; }
   .v2-ref-meta { grid-template-columns: 1fr; gap: 20px; padding-block: 26px; }
-  .v2-ref-meta p + p { padding: 18px 0 0; border-top: 1px solid #d5cdbf; border-left: 0; }
+  .v2-ref-meta p + p { padding: 18px 0 0; border-top: 1px solid var(--line); border-left: 0; }
   .v2-ref-label { position: static; }
   .v2-ref-block h2, .v2-ref-next h2 { font-size: clamp(1.6rem, 5vw, 2rem); }
   .v2-ref-next a { width: 48px; height: 48px; }
